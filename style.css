@@ -1,0 +1,13 @@
+.btn-dia {
+    background-color: rgb(201, 238, 238);
+}
+
+.btn-noche {
+    color: azure;
+    background-color: darkslategrey;
+}
+
+.bg-noche {
+    background-color: dimgray;
+    color: azure;
+}
